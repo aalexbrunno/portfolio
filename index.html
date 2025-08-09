@@ -1,0 +1,135 @@
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Bruno - Desenvolvedor Freelancer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="script.js" type="module"></script>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="#">Alex Bruno</a>
+      </div>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <h1>Alex Bruno</h1>
+        <p>Desenvolvedor Freelancer - Criando soluções digitais inovadoras.</p>
+        <a href="#projetos" class="button">Meus Projetos</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="about">
+      <h2>Sobre Mim</h2>
+      <div class="profile">
+        <img src="Foto_De_Terno (1).jpeg" alt="Foto de Alex Bruno" class="profile-image">
+        <p>Olá, sou Alex Bruno, um desenvolvedor freelancer apaixonado por criar soluções digitais que fazem a diferença. Com habilidades em diversas tecnologias e uma abordagem focada em resultados, estou sempre pronto para encarar novos desafios e transformar ideias em realidade. Tenho formação técnica em Análise e Desenvolvimento de Sistemas e atualmente sou estudante de Engenharia de Controle e Automação.</p>
+      </div>
+    </section>
+
+    <section id="habilidades" class="skills">
+      <h2>Habilidades</h2>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <i class="fab fa-html5"></i>
+          <h3>HTML5</h3>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-css3-alt"></i>
+          <h3>CSS3</h3>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-js"></i>
+          <h3>JavaScript</h3>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-react"></i>
+          <h3>React</h3>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-node-js"></i>
+          <h3>Node.js</h3>
+        </div>
+        <div class="skill-item">
+          <i class="fas fa-database"></i>
+          <h3>SQL</h3>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-git"></i>
+          <h3>Git</h3>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-python"></i>
+          <h3>Python</h3>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-cuttlefish"></i>
+          <h3>C</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="projects">
+      <h2>Projetos</h2>
+      <div class="projects-grid">
+        <div class="project-item" onclick="window.open('https://aalexbrunno.github.io/escritorio-de-advocacia/', '_blank')">
+          <img src="escritorio de advocacia.png" alt="Site Escritório de Advocacia" style="cursor:pointer;">
+          <h3 style="cursor:pointer;">Projeto 1</h3>
+          <p>Site institucional para Escritório de Advocacia</p>
+          <a href="https://aalexbrunno.github.io/escritorio-de-advocacia/" target="_blank" class="button">Ver Detalhes</a>
+        </div>
+        <div class="project-item" onclick="window.open('https://aalexbrunno.github.io/sabor-nordestino/', '_blank')">
+          <img src="restaurante nordestino.png" alt="Site Restaurante Nordestino" style="cursor:pointer;">
+          <h3 style="cursor:pointer;">Projeto 2</h3>
+          <p>Site institucional para um Restaurante Nordestino</p>
+          <a href="https://aalexbrunno.github.io/sabor-nordestino/" target="_blank" class="button">Ver Detalhes</a>
+        </div>
+        <!-- Adicione mais projetos conforme necessário -->
+      </div>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2>Contato</h2>
+      <p>Entre em contato para discutir seu próximo projeto!</p>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Nome:</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem:</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="button">Enviar Mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Alex Bruno - Desenvolvedor Freelancer</p>
+    <hr class="footer-separator">
+    <p class="footer-email">aalexbrunnowork@gmail.com</p>
+  </footer>
+</body>
+
+</html>
